@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="O'zbekiston bo'ylab tarixiy shaharlar va unutilmas sayohatlar">
+  <title>UZ TRAVEL - O'zbekiston bo'ylab sayohat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html" aria-label="Bosh sahifa">
+        <span class="logo-mark">UZ</span>
+        <span>TRAVEL</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menyuni ochish">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Asosiy navigatsiya">
+        <a class="active" href="index.html">Bosh sahifa</a>
+        <a href="samarqand.html">Samarqand</a>
+        <a href="buxoro.html">Buxoro</a>
+        <a href="xiva.html">Xiva</a>
+        <a href="#reja">Sayohat rejasi</a>
+        <a class="nav-button" href="#bron">Bron qilish</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Tarix, madaniyat va qulaylik</p>
+        <h1>O'zbekiston bo'ylab unutilmas sayohat!</h1>
+        <p>Qadimiy shaharlardan hayratlaning, sharqona mehmondo‘stlikni his qiling va O‘zbekistonning nozik go‘zalligini kashf eting.</p>
+        <a class="primary-button" href="#shaharlar">Sayohatni boshlash <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section id="shaharlar" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow dark">Mashhur yo‘nalishlar</p>
+          <h2>Uning olamiga kirib boradigan shaharlar</h2>
+        </div>
+        <div class="city-grid">
+          <article class="city-card reveal">
+            <img src="images/registan.JPG" alt="Samarqanddagi Registon maydoni" loading="lazy">
+            <div class="card-body">
+              <span class="city-number">01</span>
+              <h3>Samarqand</h3>
+              <p>Moviy gumbazlar, ulug‘vor madrasalar va Buyuk Ipak yo‘lining gavhari.</p>
+              <a class="text-link" href="samarqand.html">Batafsil <span>→</span></a>
+            </div>
+          </article>
+          <article class="city-card reveal">
+            <img src="images/ark.jpg" alt="Buxorodagi Ark qal'asi" loading="lazy">
+            <div class="card-body">
+              <span class="city-number">02</span>
+              <h3>Buxoro</h3>
+              <p>Ming yillik tarix, diniy majmualar va qadimiy savdo ko‘chalari shahri.</p>
+              <a class="text-link" href="buxoro.html">Batafsil <span>→</span></a>
+            </div>
+          </article>
+          <article class="city-card reveal">
+            <img src="images/ichan-qala.jpg" alt="Xivadagi Ichan qal'a devorlari" loading="lazy">
+            <div class="card-body">
+              <span class="city-number">03</span>
+              <h3>Xiva</h3>
+              <p>Saxovatli mexmonxona va ochiq osmondagi muzeyga aylangan qadimiy shahar.</p>
+              <a class="text-link" href="xiva.html">Batafsil <span>→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reja" class="section plan-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow dark">3 kunlik yo‘l xaritasi</p>
+          <h2>Sayohat rejasi</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kun</th>
+                <th>Shahar</th>
+                <th>Tarixiy joylar</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td rowspan="2"><strong>1-kun</strong></td>
+                <td rowspan="2">Samarqand</td>
+                <td>Registon maydoni</td>
+              </tr>
+              <tr>
+                <td>Amir Temur maqbarasi</td>
+              </tr>
+              <tr>
+                <td rowspan="2"><strong>2-kun</strong></td>
+                <td rowspan="2">Buxoro</td>
+                <td>Ark qal'asi</td>
+              </tr>
+              <tr>
+                <td>Minorai Kalon</td>
+              </tr>
+              <tr>
+                <td rowspan="2"><strong>3-kun</strong></td>
+                <td rowspan="2">Xiva</td>
+                <td>Ichan qal'a</td>
+              </tr>
+              <tr>
+                <td>Kalta Minor</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="bron" class="booking-section">
+      <div class="container booking-wrap">
+        <div class="booking-copy">
+          <p class="eyebrow">Shaxsiy sayohat</p>
+          <h2>Sayohatingizni bugun boshlang</h2>
+          <p>Quyidagi ma'lumotlarni qoldiring va mutaxassislarimiz siz bilan tez orada bog‘lanadi.</p>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <div class="form-row">
+            <label for="name">Ism</label>
+            <input id="name" name="name" type="text" placeholder="Ismingizni kiriting" required>
+          </div>
+          <div class="form-row">
+            <label for="date">Sayohat sanasi</label>
+            <input id="date" name="date" type="date" required>
+          </div>
+          <div class="form-row">
+            <label for="people">Odamlar soni</label>
+            <input id="people" name="people" type="number" min="1" max="50" value="1" required>
+          </div>
+          <div class="form-row">
+            <label for="city">Shahar tanlash</label>
+            <select id="city" name="city" required>
+              <option value="">Shaharni tanlang</option>
+              <option>Samarqand</option>
+              <option>Buxoro</option>
+              <option>Xiva</option>
+            </select>
+          </div>
+          <button class="primary-button form-button" type="submit">Bron qilish <span aria-hidden="true">→</span></button>
+          <p class="form-message" id="formMessage" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo footer-logo" href="index.html"><span class="logo-mark">UZ</span><span>TRAVEL</span></a>
+        <p>O'zbekiston go‘zalligini dunyo bo‘ylab tanitamiz.</p>
+      </div>
+      <div>
+        <h3>Aloqa</h3>
+        <p>+998 90 123 45 67</p>
+        <p>hello@uztravel.uz</p>
+        <p>Toshkent, O'zbekiston</p>
+      </div>
+      <div>
+        <h3>Ijtimoiy tarmoqlar</h3>
+        <div class="socials">
+          <a href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">Telegram</a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="container copyright">© 2026 UZ TRAVEL. Barcha huquqlar himoyalangan.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
